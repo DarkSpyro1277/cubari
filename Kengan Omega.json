@@ -6,11 +6,19 @@
   "cover": "https://mangadex.org/covers/2063ced4-bf94-4471-8772-75f6720be008/2e5b720d-197c-4d2f-8d9c-46505ec92d69.jpg",
   "chapters": {
     "378": {
-      "title": "378",
+      "title": "The Mad",
       "volume": "",
       "last_updated": "1797777233",
       "groups": {
         "Comikey": "/proxy/api/imgur/chapter/s8MLMN9"
+      }
+    },
+    "379": {
+      "title": "Hard",
+      "volume": "",
+      "last_updated": "1797777462",
+      "groups": {
+        "Comikey": "/proxy/api/imgur/chapter/cUPVRgt"
       }
     }
   }
